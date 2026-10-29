@@ -29,12 +29,6 @@
     <!-- Top bar -->
     <header class="wrap flex items-center gap-6 py-[22px]" aria-label="Site header">
       <a href="#top" id="text-highlight" class="logo animate-text-fill">playground<span class="dot">.</span></a>
-      <nav aria-label="Primary" class="ml-3 hidden gap-1.5 text-sm sm:flex">
-        <a href="#widgets" class="rounded-lg px-2.5 py-2.5 text-ink no-underline hover:text-accent">Widgets</a>
-        <a href="#widget-01" class="rounded-lg px-2.5 py-2.5 text-ink no-underline hover:text-accent">About</a>
-        <a href="https://github.com/aniqatc/playground" target="_blank" class="rounded-lg px-2.5 py-2.5 text-ink no-underline hover:text-accent">Source</a>
-        <a href="https://aniqa.dev" target="_blank" class="rounded-lg px-2.5 py-2.5 text-ink no-underline hover:text-accent">aniqa.dev</a>
-      </nav>
       <button class="theme-btn ml-auto" id="theme-btn" aria-label="Toggle light and dark mode" title="Toggle theme">
         <svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
         <svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
@@ -45,10 +39,7 @@
     <section id="top" class="wrap pb-12 pt-6 sm:pb-16 sm:pt-14" aria-label="Introduction">
       <div class="grid items-end gap-9 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] lg:gap-14">
         <div class="flex flex-col gap-5 sm:gap-7">
-          <p class="rise delay-1 m-0 font-mono text-[13px] text-muted">
-            A full-stack sandbox by <a href="https://aniqa.dev" target="_blank" class="text-ink">Aniqa</a>
-          </p>
-          <h1 class="rise delay-2 m-0 font-display text-[42px] font-bold leading-[1.02] tracking-[-0.045em] sm:text-[clamp(44px,6.4vw,88px)] sm:leading-[0.98]">
+          <h1 class="rise delay-2 m-0 font-display text-[42px] font-bold leading-[1.02] tracking-[-0.045em] sm:text-[clamp(44px,6.4vw,72px)] sm:leading-[0.98]">
             Seven small apps.<br />One big<span class="text-accent"> playground.</span>
           </h1>
           <p class="rise delay-3 m-0 max-w-[560px] text-base leading-relaxed text-muted sm:text-lg">
@@ -92,7 +83,6 @@
     <div id="widgets" class="wrap scroll-mt-6 pb-24">
       <div class="mb-5 flex items-baseline gap-4">
         <h2 class="m-0 font-display text-[28px] font-bold tracking-[-0.03em]">The widgets</h2>
-        <span class="hidden font-mono text-xs text-muted sm:inline">GPL-3.0 · new widget ideas welcome</span>
       </div>
       <main class="relative grid min-h-[320px] grid-cols-12 gap-4 sm:gap-5" id="js-main-container">
         <div class="col-span-12 flex flex-col items-center gap-2 py-24 text-center" role="status">
@@ -110,7 +100,6 @@
 
     <footer class="wrap flex flex-wrap items-center justify-between gap-4 border-t border-line pb-10 pt-7 text-sm text-muted">
       <span>Built by <a href="https://aniqa.dev" target="_blank" class="text-ink">Aniqa</a></span>
-      <span class="font-mono text-xs">Frontend on Vercel · API on Heroku · Data in MongoDB Atlas</span>
       <a href="https://github.com/aniqatc/playground" target="_blank" class="text-ink">GitHub ↗</a>
     </footer>
   </body>
