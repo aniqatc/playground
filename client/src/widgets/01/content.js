@@ -4,7 +4,7 @@ import { card, docsUrl } from '../_card';
 const stack = [
   { label: 'Frontend', items: ['HTML', 'JavaScript', 'Sass', 'Tailwind', 'PostCSS', 'Autoprefixer', 'Webpack'] },
   { label: 'Backend', items: ['Node.js', 'Express', 'MongoDB', 'Mongoose'] },
-  { label: 'Hosting', items: ['Vercel', 'Heroku'] },
+  { label: 'Hosting', items: ['Vercel', 'MongoDB Atlas'] },
 ];
 
 const stackMarkup = stack

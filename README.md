@@ -15,7 +15,7 @@ A collection of eight independent widgets, from a graphing calculator to a commu
 
 - HTML, Sass, Tailwind CSS and JavaScript, bundled with Webpack
 - Node, Express, MongoDB and Mongoose
-- Vercel (frontend), Heroku (backend) and MongoDB Atlas
+- Vercel (frontend and backend) and MongoDB Atlas
 - Each widget's extra libraries and APIs are listed under its feature below
 
 ## Features
@@ -116,11 +116,10 @@ playground/
 │   │       └── 08/          # Community bookmarks
 │   ├── webpack.config.js    # Bundling, Sass/PostCSS, env variables, PWA manifest
 │   └── tailwind.config.js
-├── server/                  # Backend (Heroku)
+├── server/                  # Backend (Vercel Functions)
 │   ├── main/                # User and like models and routes
 │   └── widgets/             # API routes, models and data fetching for widgets 03–08
 ├── server.js                # Express setup, routes and scheduled data refreshes
-├── Procfile                 # Heroku start command
 └── docs/                    # Build notes for the site and each widget, plus screenshots
 ```
 
@@ -178,7 +177,7 @@ npm install && npm start            # site on port 8080
 | Command | Where | What it does |
 | --- | --- | --- |
 | `npm run start:dev` | root | API in development (local CORS origin) |
-| `npm start` | root | API in production (Heroku) |
+| `npm start` | root | API in production |
 | `npm start` | client | Dev server |
 | `npm run build` | client | Production build |
 | `npm run lint` / `lint:fix` | client | ESLint (`lint:server` in root) |

@@ -46,4 +46,4 @@
   - Configures Prettier for consistent server-side code formatting
   - Specifies rules for quotes, commas, indentation, and line width
 
-- [Procfile](../../Procfile): Specifies the command to start the server on Heroku
+- [vercel.json](../../vercel.json): Schedules the daily market and monthly lottery refreshes as Vercel Cron Jobs
