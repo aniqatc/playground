@@ -12,12 +12,20 @@
  *   --won text color that sits on top of --wf
  */
 
+// Grid widths: phones always stack; on tablets most widgets sit two across,
+// and the "-wide" variants take the full row because they get cramped at half width
 const SPANS = {
   4: 'col-span-12 md:col-span-6 xl:col-span-4',
+  '4-wide': 'col-span-12 xl:col-span-4',
   5: 'col-span-12 md:col-span-6 xl:col-span-5',
   7: 'col-span-12 md:col-span-6 xl:col-span-7',
+  '7-wide': 'col-span-12 xl:col-span-7',
   12: 'col-span-12',
 };
+
+// Drawn "opens in a new tab" arrow, used instead of the ↗ character
+// (some phones render that character as a colored emoji)
+export const externalArrow = `<svg class="external-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>`;
 
 const heartIcon = `<svg width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21.2l8.8-8.8a5.5 5.5 0 0 0 0-7.8z"></path></svg>`;
 
@@ -27,7 +35,7 @@ const heartIcon = `<svg width="16" height="16" viewBox="0 0 24 24" stroke="curre
  * @param {string} options.title     widget name shown in the header
  * @param {string} [options.tags]    short tech list shown on the right of the header
  * @param {{w: string, wf: string, won: string}} options.color
- * @param {4|5|7|12} [options.span]  width on the 12-column grid at desktop size
+ * @param {4|'4-wide'|5|7|'7-wide'|12} [options.span]  width on the 12-column grid (see SPANS)
  * @param {string} [options.note]    short text shown in the footer (hidden on phones)
  * @param {string} [options.docs]    URL for the "Build notes" link
  * @param {string} [options.footerExtra] extra footer markup (e.g. a reset button)

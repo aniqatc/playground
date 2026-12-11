@@ -1,5 +1,5 @@
 import './style.scss';
-import { card, docsUrl } from '../_card';
+import { card, docsUrl, externalArrow } from '../_card';
 
 const numberInput = (n) => `
   <div class="number-input-wrapper">
@@ -36,12 +36,12 @@ export function getMarkup() {
           <div class="tooltip megaball-content" id="lottery-info-mega" role="region" aria-label="Mega Millions info" inert>
             <p><span class="label">Drawings</span><strong>Tues & Fri @ 11pm ET</strong></p>
             <p><span class="label">Numbers</span>5 numbers <strong>(1–70)</strong> & 1 Mega Ball <strong>(1–25)</strong></p>
-            <a href="https://www.megamillions.com" target="_blank" rel="noopener noreferrer" class="tooltip-link" aria-label="Visit official Mega Millions site (opens in a new tab)">Visit official site ↗</a>
+            <a href="https://www.megamillions.com" target="_blank" rel="noopener noreferrer" class="tooltip-link" aria-label="Visit official Mega Millions site (opens in a new tab)">Visit official site ${externalArrow}</a>
           </div>
           <div class="tooltip powerball-content hidden" id="lottery-info-power" role="region" aria-label="Powerball info" inert>
             <p><span class="label">Drawings</span><strong>Mon, Wed & Sat @ 10:59pm ET</strong></p>
             <p><span class="label">Numbers</span>5 numbers <strong>(1–69)</strong> + 1 Powerball <strong>(1–26)</strong></p>
-            <a href="https://www.powerball.com" target="_blank" rel="noopener noreferrer" class="tooltip-link" aria-label="Visit official Powerball site (opens in a new tab)">Visit official site ↗</a>
+            <a href="https://www.powerball.com" target="_blank" rel="noopener noreferrer" class="tooltip-link" aria-label="Visit official Powerball site (opens in a new tab)">Visit official site ${externalArrow}</a>
           </div>
         </div>
       </header>

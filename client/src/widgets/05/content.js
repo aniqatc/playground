@@ -9,7 +9,7 @@ export function getMarkup() {
     title: 'Financial markets',
     tags: 'Twelve Data · Alpha Vantage · Open Exchange · Chart.js',
     color: { w: '#2F9E5B', wf: '#1F7A45', won: '#FFFFFF' },
-    span: 7,
+    span: '7-wide',
     docs: docsUrl('05-fin-market.md'),
     body: `
       <section class="content-head">

@@ -3,16 +3,24 @@
 // light/dark values needed here.
 
 #widget-01 {
+  // three short columns side by side, so the card stays compact on desktop
   .about-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr) minmax(0, 1.25fr);
     gap: 28px;
+    align-items: start;
+  }
+
+  .about-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
   }
 
   .about-stack {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 12px;
   }
 
   .about-intro {
@@ -24,13 +32,16 @@
     }
   }
 
+  // label and its tags on one line
   .stack-group {
     display: flex;
-    flex-direction: column;
-    gap: 8px;
+    align-items: baseline;
+    gap: 12px;
   }
 
   .stack-label {
+    flex-shrink: 0;
+    width: 76px;
     color: var(--muted);
     font-family: 'Geist Mono', monospace;
     font-size: 11.5px;
@@ -105,7 +116,19 @@
     }
   }
 
+  // tablets: summary and stack side by side, chart underneath
   @media (max-width: 1100px) {
+    .about-grid {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+
+    .about-activity {
+      grid-column: 1 / -1;
+    }
+  }
+
+  // phones: everything stacks
+  @media (max-width: 640px) {
     .about-grid {
       grid-template-columns: 1fr;
     }

@@ -1,5 +1,5 @@
 import './style.scss';
-import { card, docsUrl } from '../_card';
+import { card, docsUrl, externalArrow } from '../_card';
 
 const stack = [
   { label: 'Frontend', items: ['HTML', 'JavaScript', 'Sass', 'Tailwind', 'PostCSS', 'Autoprefixer', 'Webpack'] },
@@ -29,18 +29,29 @@ export function getMarkup() {
     docs: docsUrl('01-about.md'),
     body: `
       <div class="about-grid">
-        <div class="about-stack">
+        <!-- Column 1: what the playground is, plus the repo link -->
+        <div class="about-summary">
           <p class="about-intro">
             A showcase featuring a variety of <strong>independent widgets</strong> with different
             functionalities, utilizing both frontend and backend technologies.
           </p>
+          <a href="https://github.com/aniqatc/playground" target="_blank" class="repo-link">
+            <i class="fa-solid fa-code-branch" aria-hidden="true"></i> View playground repository
+            <span class="arrow">→</span>
+          </a>
+        </div>
+
+        <!-- Column 2: the stack, one row per group -->
+        <div class="about-stack">
           ${stackMarkup}
         </div>
+
+        <!-- Column 3: GitHub contribution chart -->
         <div class="about-activity">
           <div class="activity-head">
             <i class="fa-brands fa-github" aria-hidden="true"></i>
             <span>GitHub activity</span>
-            <a href="https://github.com/aniqatc" target="_blank">@aniqatc ↗</a>
+            <a href="https://github.com/aniqatc" target="_blank" class="inline-flex items-center gap-1">@aniqatc ${externalArrow}</a>
           </div>
           <a href="https://github.com/aniqatc" target="_blank" class="gh-chart">
             <img
@@ -53,10 +64,6 @@ export function getMarkup() {
               alt="aniqatc's GitHub contribution chart"
               class="gh-image hidden dark:block"
             />
-          </a>
-          <a href="https://github.com/aniqatc/playground" target="_blank" class="repo-link">
-            <i class="fa-solid fa-code-branch" aria-hidden="true"></i> View playground repository
-            <span class="arrow">→</span>
           </a>
         </div>
       </div>

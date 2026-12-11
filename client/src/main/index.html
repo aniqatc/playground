@@ -35,55 +35,20 @@
       </button>
     </header>
 
-    <!-- Hero -->
-    <section id="top" class="wrap pb-12 pt-6 sm:pb-16 sm:pt-14" aria-label="Introduction">
-      <div class="grid items-end gap-9 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] lg:gap-14">
-        <div class="flex flex-col gap-5 sm:gap-7">
-          <h1 class="rise delay-2 m-0 font-display text-[42px] font-bold leading-[1.02] tracking-[-0.045em] sm:text-[clamp(44px,6.4vw,72px)] sm:leading-[0.98]">
-            Seven small apps.<br />One big<span class="text-accent"> playground.</span>
-          </h1>
-          <p class="rise delay-3 m-0 max-w-[560px] text-base leading-relaxed text-muted sm:text-lg">
-            Each widget is its own little product with a real backend behind it — built to learn one new thing at a time.
-            They're all live, so go ahead and poke at them.
-          </p>
-          <div class="rise delay-4 flex flex-wrap gap-3">
-            <a href="#widgets" class="btn btn-primary">
-              Start playing
-              <svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"></path></svg>
-            </a>
-            <a href="https://github.com/aniqatc/playground" target="_blank" class="btn">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path></svg>
-              View the source
-            </a>
-          </div>
-        </div>
-
-        <div class="rise delay-5 rounded-[18px] border border-line bg-card px-5 pb-3 pt-4">
-          <div class="colorbar flex h-1.5 gap-1" aria-hidden="true">
-            <span class="bg-[#E5484D]"></span><span class="bg-[#E8762B]"></span><span class="bg-[#E0AA00]"></span><span class="bg-[#2F9E5B]"></span><span class="bg-[#12A4C7]"></span><span class="bg-[#4F5BFF]"></span><span class="bg-[#7B4CC9]"></span>
-          </div>
-          <div class="flex items-baseline justify-between px-1 pb-2.5 pt-3.5">
-            <h2 class="m-0 font-mono text-xs font-medium uppercase tracking-[0.08em] text-muted">Index</h2>
-            <span class="font-mono text-xs text-muted">likes</span>
-          </div>
-          <nav aria-label="Widgets index" class="flex flex-col">
-            <a class="index-row" href="#widget-02"><span class="font-mono text-xs text-muted">02</span><span class="swatch bg-[#E5484D]"></span><span>Calculator</span><span class="font-mono text-xs text-muted" data-like-count="02"></span></a>
-            <a class="index-row" href="#widget-03"><span class="font-mono text-xs text-muted">03</span><span class="swatch bg-[#E8762B]"></span><span>Digital footprint</span><span class="font-mono text-xs text-muted" data-like-count="03"></span></a>
-            <a class="index-row" href="#widget-04"><span class="font-mono text-xs text-muted">04</span><span class="swatch bg-[#E0AA00]"></span><span>Task manager</span><span class="font-mono text-xs text-muted" data-like-count="04"></span></a>
-            <a class="index-row" href="#widget-05"><span class="font-mono text-xs text-muted">05</span><span class="swatch bg-[#2F9E5B]"></span><span>Financial markets</span><span class="font-mono text-xs text-muted" data-like-count="05"></span></a>
-            <a class="index-row" href="#widget-06"><span class="font-mono text-xs text-muted">06</span><span class="swatch bg-[#12A4C7]"></span><span>Lottery history</span><span class="font-mono text-xs text-muted" data-like-count="06"></span></a>
-            <a class="index-row" href="#widget-07"><span class="font-mono text-xs text-muted">07</span><span class="swatch bg-[#4F5BFF]"></span><span>Repo card</span><span class="font-mono text-xs text-muted" data-like-count="07"></span></a>
-            <a class="index-row" href="#widget-08"><span class="font-mono text-xs text-muted">08</span><span class="swatch bg-[#7B4CC9]"></span><span>Community bookmarks</span><span class="font-mono text-xs text-muted" data-like-count="08"></span></a>
-          </nav>
-        </div>
-      </div>
+    <!-- Intro: one sentence that names what each widget does, each part linking to that widget -->
+    <section id="top" class="wrap pb-8 pt-2 sm:pb-10 sm:pt-6" aria-label="Introduction">
+      <h1 class="rise delay-2 intro-sentence m-0 max-w-[980px] font-display text-[21px] font-semibold leading-normal tracking-[-0.02em] sm:text-[26px]">
+        Seven little apps where you can <a href="#widget-02" class="intro-link" style="--link: #E5484D">graph a function</a>, <a href="#widget-03" class="intro-link" style="--link: #E8762B">see what websites know about you</a>, <a href="#widget-04" class="intro-link" style="--link: #E0AA00">plan your to-dos</a>, <a href="#widget-05" class="intro-link" style="--link: #2F9E5B">check a stock or currency</a>, <a href="#widget-06" class="intro-link" style="--link: #12A4C7">test your lottery numbers</a>, <a href="#widget-07" class="intro-link" style="--link: #4F5BFF">turn a GitHub repo into a card</a> and <a href="#widget-08" class="intro-link" style="--link: #7B4CC9">share a good link</a>.
+      </h1>
+      <p class="rise delay-3 m-0 mt-3 max-w-[760px] text-[15px] leading-relaxed text-muted">
+        I built each one to learn one new thing, from APIs and charts to databases. Every widget has its own frontend
+        and a real Node + MongoDB backend, so they all work. Each one also comes with build notes on how it was made.
+      </p>
     </section>
 
     <!-- Widgets -->
     <div id="widgets" class="wrap scroll-mt-6 pb-24">
-      <div class="mb-5 flex items-baseline gap-4">
-        <h2 class="m-0 font-display text-[28px] font-bold tracking-[-0.03em]">The widgets</h2>
-      </div>
+      <h2 class="sr-only-text">The widgets</h2>
       <main class="relative grid min-h-[320px] grid-cols-12 gap-4 sm:gap-5" id="js-main-container">
         <div class="col-span-12 flex flex-col items-center gap-2 py-24 text-center" role="status">
           <div class="flex flex-row gap-2">
@@ -96,11 +61,19 @@
         </div>
         <!-- Widget content added dynamically with JS -->
       </main>
+
+      <!-- Source link sits under the widgets so the intro stays about the apps themselves -->
+      <div class="mt-10 flex justify-center">
+        <a href="https://github.com/aniqatc/playground" target="_blank" class="btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path></svg>
+          View the source on GitHub
+        </a>
+      </div>
     </div>
 
     <footer class="wrap flex flex-wrap items-center justify-between gap-4 border-t border-line pb-10 pt-7 text-sm text-muted">
       <span>Built by <a href="https://aniqa.dev" target="_blank" class="text-ink">Aniqa</a></span>
-      <a href="https://github.com/aniqatc/playground" target="_blank" class="text-ink">GitHub ↗</a>
+      <a href="https://github.com/aniqatc/playground" target="_blank" class="inline-flex items-center gap-1 text-ink">GitHub <svg class="external-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a>
     </footer>
   </body>
 </html>

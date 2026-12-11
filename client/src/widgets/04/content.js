@@ -14,7 +14,7 @@ export function getMarkup() {
     title: 'Task manager',
     tags: 'MongoDB · Flatpickr',
     color: { w: '#E0AA00', wf: '#F0B90B', won: '#1A1400' },
-    span: 4,
+    span: '4-wide',
     note: 'Tasks saved per visitor',
     docs: docsUrl('04-todo-list.md'),
     body: `

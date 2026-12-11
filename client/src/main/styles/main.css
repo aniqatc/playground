@@ -218,46 +218,27 @@ body img {
     transform: translateY(3px);
   }
 
-  /* ---------- hero index ---------- */
-  .index-row {
-    display: grid;
-    grid-template-columns: 28px 12px 1fr auto;
-    align-items: center;
-    gap: 12px;
-    min-height: 44px;
-    padding: 0 4px;
-    border-bottom: 1px solid var(--line);
+  /* ---------- intro sentence ---------- */
+  /* each widget name is a link underlined in that widget's color (set as --link inline) */
+  .intro-link {
     color: var(--ink);
-    text-decoration: none;
-    transition: padding 0.25s var(--ease);
+    text-decoration-line: underline;
+    text-decoration-color: var(--link);
+    text-decoration-thickness: 3px;
+    text-underline-offset: 6px;
+    transition: text-decoration-thickness 0.2s var(--ease), color 0.2s;
   }
-  .index-row:last-child {
-    border-bottom: 0;
+  .intro-link:hover {
+    color: var(--link);
+    text-decoration-thickness: 5px;
   }
-  .index-row:hover {
-    padding-left: 8px;
+
+  /* drawn "opens in a new tab" arrow (see externalArrow in widgets/_card.js) */
+  .external-arrow {
+    display: inline-block;
+    flex-shrink: 0;
+    vertical-align: -1px;
   }
-  .index-row .swatch {
-    width: 12px;
-    height: 12px;
-    border-radius: 4px;
-    transition: transform 0.25s var(--ease);
-  }
-  .index-row:hover .swatch {
-    transform: scale(1.35) rotate(12deg);
-  }
-  .colorbar span {
-    flex: 1;
-    border-radius: 3px;
-    transform-origin: left;
-    animation: grow 0.7s var(--ease) both;
-  }
-  .colorbar span:nth-child(2) { animation-delay: 0.05s; }
-  .colorbar span:nth-child(3) { animation-delay: 0.1s; }
-  .colorbar span:nth-child(4) { animation-delay: 0.15s; }
-  .colorbar span:nth-child(5) { animation-delay: 0.2s; }
-  .colorbar span:nth-child(6) { animation-delay: 0.25s; }
-  .colorbar span:nth-child(7) { animation-delay: 0.3s; }
 
   /* ---------- widget card shell (see widgets/_card.js) ---------- */
   .widget-card {
@@ -360,8 +341,7 @@ body img {
     display: inline-block;
     transition: transform 0.25s var(--ease);
   }
-  .docs-link:hover .arrow,
-  .index-row:hover .arrow {
+  .docs-link:hover .arrow {
     transform: translateX(4px);
   }
 

@@ -1,3 +1,4 @@
+import { externalArrow } from '../../_card';
 import marketContext from './context.js';
 import { createChart, destroyChart } from './charts';
 
@@ -36,7 +37,7 @@ function stockCardHTML(stock, expanded) {
           <div><dt>Exchange</dt><dd>${stock.exchange}</dd></div>
           <div><dt>Year low</dt><dd>${money(stock.yearLow)}</dd></div>
           <div><dt>Year high</dt><dd>${money(stock.yearHigh)}</dd></div>
-          <div><dt>Website</dt><dd><a href="${stock.website}" target="_blank" rel="noopener noreferrer" aria-label="Visit ${stock.name} website (opens in a new tab)">Visit ↗</a></dd></div>
+          <div><dt>Website</dt><dd><a href="${stock.website}" target="_blank" rel="noopener noreferrer" aria-label="Visit ${stock.name} website (opens in a new tab)">Visit ${externalArrow}</a></dd></div>
         </dl>
         <div class="card-body--chart">
           <span class="chart-label">7-day trend</span>

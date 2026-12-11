@@ -7,7 +7,7 @@ export function getMarkup() {
     title: 'Community bookmarks',
     tags: 'Cheerio · Safe Browsing · Natural · leo-profanity',
     color: { w: '#7B4CC9', wf: '#7B4CC9', won: '#FFFFFF' },
-    span: 7,
+    span: '7-wide',
     note: 'Links are safety-checked and auto-tagged',
     docs: docsUrl('08-bookmarks.md'),
     body: `
