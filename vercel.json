@@ -1,0 +1,6 @@
+{
+  "crons": [
+    { "path": "/jobs/refresh-markets", "schedule": "0 16 * * 1-5" },
+    { "path": "/jobs/refresh-lottery", "schedule": "0 5 1 * *" }
+  ]
+}

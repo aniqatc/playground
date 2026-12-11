@@ -6,7 +6,6 @@ const useragent = require('express-useragent');
 const app = express();
 const port = process.env.PORT || 3000;
 const db = process.env.DB_URI.replace('<PASSWORD>', process.env.DB_PW);
-const cron = require('node-cron');
 
 // connect widget db
 mongoose
@@ -45,27 +44,11 @@ app.use('/widget/lottery/powerball/', powerballRouter);
 app.use('/widget/gh/', ghRouter);
 app.use('/widget/bookmark/', bookmarkRouter);
 
-// daily data refresh
-const marketData = require('./server/widgets/05/market/marketData');
-const currencyData = require('./server/widgets/05/currency/currencyData');
-cron.schedule(
-  '0 11 * * 1-5',
-  async () => {
-    await marketData.getFeaturedStocks();
-    await currencyData.fetchExchangeRate();
-  },
-  { timezone: 'America/New_York' }
-);
-
-// monthly data refresh
-const lotteryData = require('./server/widgets/06/lotteryData');
-cron.schedule(
-  '0 0 1 * *',
-  async () => {
-    await lotteryData.updateLotteryData();
-  },
-  { timezone: 'America/New_York' }
-);
+// scheduled data refresh
+// Vercel Cron calls these routes (see vercel.json) instead of node-cron,
+// because a serverless function isn't running between requests
+const scheduledJobsRouter = require('./server/main/routers/scheduledJobsRouter');
+app.use('/jobs/', scheduledJobsRouter);
 
 // redirect backend host to frontend
 app.use((req, res, next) => {
@@ -76,7 +59,12 @@ app.use((req, res, next) => {
 });
 
 // server
-app.listen(port, () => {
-  console.log(`App running on port: ${port}...`);
-  console.log(`Environment: ${process.env.NODE_ENV}`);
-});
+// On Vercel the exported app is the function, so only listen when run locally
+if (!process.env.VERCEL) {
+  app.listen(port, () => {
+    console.log(`App running on port: ${port}...`);
+    console.log(`Environment: ${process.env.NODE_ENV}`);
+  });
+}
+
+module.exports = app;
