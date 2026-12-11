@@ -29,16 +29,12 @@ export function getMarkup() {
     docs: docsUrl('01-about.md'),
     body: `
       <div class="about-grid">
-        <!-- Column 1: what the playground is, plus the repo link -->
+        <!-- Column 1: what the playground is -->
         <div class="about-summary">
           <p class="about-intro">
             A showcase featuring a variety of <strong>independent widgets</strong> with different
             functionalities, utilizing both frontend and backend technologies.
           </p>
-          <a href="https://github.com/aniqatc/playground" target="_blank" class="repo-link">
-            <i class="fa-solid fa-code-branch" aria-hidden="true"></i> View playground repository
-            <span class="arrow">→</span>
-          </a>
         </div>
 
         <!-- Column 2: the stack, one row per group -->

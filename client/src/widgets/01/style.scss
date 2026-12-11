@@ -98,24 +98,6 @@
     height: auto;
   }
 
-  .repo-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    align-self: flex-start;
-    color: var(--muted);
-    font-size: 13.5px;
-    text-decoration: none;
-
-    &:hover {
-      color: var(--ink);
-
-      .arrow {
-        transform: translateX(4px);
-      }
-    }
-  }
-
   // tablets: summary and stack side by side, chart underneath
   @media (max-width: 1100px) {
     .about-grid {
