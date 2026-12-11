@@ -2,7 +2,7 @@
 
 **Relevant files**: [/client/src/main/styles/main.css](../../client/src/main/styles/main.css), [/client/src/widgets/\_card.js](../../client/src/widgets/_card.js) and [/client/src/widgets/\*](../../client/src/widgets/)
 
-The overall webpage (header, hero, widget index, grid and footer) is built with Tailwind utility classes in the main `index.html` file. The individual widgets use SCSS, in a `style.scss` file inside each widget's folder.
+The overall webpage (header, intro sentence, widget grid and footer) is built with Tailwind utility classes in the main `index.html` file. The individual widgets use SCSS, in a `style.scss` file inside each widget's folder.
 
 **Here are some key points**:
 

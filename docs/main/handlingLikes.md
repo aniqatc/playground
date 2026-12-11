@@ -59,7 +59,7 @@ This function sets up event listeners and initial states for the like buttons an
 In v2 the buttons and counts are found by **data attributes** instead of by their position in the page:
 
 - `[data-like-btn="02"]` is the like button in a widget's footer (rendered by the shared `card()` helper)
-- `[data-like-count="02"]` is any element that shows that widget's count. There are two per widget: one in the card footer and one in the widget index in the hero
+- `[data-like-count="02"]` is any element that shows that widget's count. There is one per widget, in its card footer
 
 The v1 version found the count with `previousElementSibling` / `nextElementSibling`, so any change to the card's markup could silently break the likes.
 

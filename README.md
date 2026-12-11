@@ -6,7 +6,7 @@ A collection of eight independent widgets, from a graphing calculator to a commu
 
 <table>
   <tr>
-    <td width="50%"><a href="https://playground.aniqa.dev"><img src="docs/screenshots/v2/playground-light.png" alt="Playground in light mode: a hero with the widget index above a grid of wide and narrow widget cards" width="100%"></a></td>
+    <td width="50%"><a href="https://playground.aniqa.dev"><img src="docs/screenshots/v2/playground-light.png" alt="Playground in light mode: a one-sentence intro linking to each widget, above a grid of wide and narrow widget cards in order" width="100%"></a></td>
     <td width="50%"><a href="https://playground.aniqa.dev"><img src="docs/screenshots/v2/playground-dark.png" alt="Playground in dark mode, showing the same grid of widget cards" width="100%"></a></td>
   </tr>
 </table>
@@ -22,7 +22,7 @@ A collection of eight independent widgets, from a graphing calculator to a commu
 
 ### 01 · About
 
-A full-width card with what the playground is for, the stack grouped into frontend, backend and hosting, my GitHub activity grid and a link to the source.
+A full-width card with what the playground is for, the stack grouped into frontend, backend and hosting, and my GitHub activity grid.
 
 **Stack:** HTML and SCSS · [Build notes](docs/widgets/01-about.md)
 
@@ -184,6 +184,14 @@ npm install && npm start            # site on port 8080
 | `npm run format` | client | Prettier (`format:server` in root) |
 
 ## Changelog
+
+### December 2026
+
+- Backend moved from a Heroku dyno to Vercel Functions, with the daily market and monthly lottery refreshes running as Vercel Cron Jobs
+- The hero is now one sentence naming what each widget does, each part linking to its widget; the headline, buttons and widget index are gone
+- Widgets keep their 01–08 order on every screen size, with Task manager, Markets and Bookmarks taking the full row on tablets
+- The About card is three compact columns, and the source link lives in the footer
+- External-link arrows are drawn icons, so they never render as emoji
 
 ### October 2026
 
